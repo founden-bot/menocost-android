@@ -309,7 +309,7 @@ class CatalogAndPricesTest {
         assertTrue(rows.isNotEmpty())
         assertTrue(rows.all { it.wear == "twice-weekly" && it.amounts == listOf(0.05) })
         assertTrue("another pair of hormones with the same numbers", feed.matches(CatalogMedicine.named("angeliq")!!.fresh(day("2026-12-24")).copy(amounts = listOf(1.0, 0.5))).isEmpty())
-        assertEquals("/?t=estradiol-patch&type=approved", feed.treatment(m)!!.approvedPath)
+        assertEquals("/?t=estradiol-patch&type=approved#comparison-results", feed.treatment(m)!!.approvedPath)
         assertEquals("/treatments/fezolinetant", feed.treatments.single { it.treatment == "fezolinetant" }.approvedPath)
         // What cannot ship today never stands above what can.
         for (c in CatalogMedicine.all) for (d in c.doses) {

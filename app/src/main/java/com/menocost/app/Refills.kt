@@ -22,7 +22,7 @@ data class RefillFeed(val version: Int, val readOn: Day, val pharmacy: String, v
     @Serializable data class Online(val service: String, val usdPer30Days: Double)
     @Serializable data class Treatment(val treatment: String, val name: String, val pricesPath: String, val approvedOnline: Online? = null) {
         /** Its prices on the site, FDA-approved products only: the board with that filter on, or the page of a medicine only its maker sells. */
-        val approvedPath get() = if (pricesPath.endsWith("/cheapest")) "/?t=$treatment&type=approved" else pricesPath
+        val approvedPath get() = if (pricesPath.endsWith("/cheapest")) "/?t=$treatment&type=approved#comparison-results" else pricesPath
     }
 
     /** The same medicine in the same strength: what ships today first, then the lowest price. Never another strength or another form. */
