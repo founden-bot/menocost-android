@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Her records follow her to a new phone. In the cloud they are kept only where Android encrypts them with her own screen lock. -->
+<data-extraction-rules>
+    <cloud-backup disableIfNoEncryptionCapabilities="true"><include domain="file" path="records.json" /></cloud-backup>
+    <device-transfer><include domain="file" path="records.json" /></device-transfer>
+</data-extraction-rules>

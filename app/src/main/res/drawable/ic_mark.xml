@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The four quarters of public/brand/icon.svg, on its own 32-unit grid. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="32" android:viewportHeight="32">
+    <path android:fillColor="#FFFFFF" android:pathData="M8,16V8A8,8 0 0 1 16,16ZM16,8H24A8,8 0 0 1 16,16ZM24,16V24A8,8 0 0 1 16,16ZM16,24H8A8,8 0 0 1 16,16Z" />
+</vector>

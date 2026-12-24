@@ -1,0 +1,1364 @@
+[
+ {
+  "id": "vivelle-dot",
+  "name": "Vivelle-Dot",
+  "group": "whole-body",
+  "form": "patch",
+  "doses": [
+   {
+    "label": "0.025 mg",
+    "amounts": [
+     0.025
+    ]
+   },
+   {
+    "label": "0.0375 mg",
+    "amounts": [
+     0.0375
+    ]
+   },
+   {
+    "label": "0.05 mg",
+    "amounts": [
+     0.05
+    ]
+   },
+   {
+    "label": "0.075 mg",
+    "amounts": [
+     0.075
+    ]
+   },
+   {
+    "label": "0.1 mg",
+    "amounts": [
+     0.1
+    ]
+   }
+  ],
+  "every": {
+   "kind": "weekdays",
+   "days": [
+    2,
+    5
+   ]
+  },
+  "treatment": "estradiol-patch",
+  "wear": "twice-weekly",
+  "bellyOnly": false,
+  "brandPath": "/brands/vivelle-dot",
+  "pricesPath": "/treatments/estradiol-patch"
+ },
+ {
+  "id": "dotti",
+  "name": "Dotti",
+  "group": "whole-body",
+  "form": "patch",
+  "doses": [
+   {
+    "label": "0.025 mg",
+    "amounts": [
+     0.025
+    ]
+   },
+   {
+    "label": "0.0375 mg",
+    "amounts": [
+     0.0375
+    ]
+   },
+   {
+    "label": "0.05 mg",
+    "amounts": [
+     0.05
+    ]
+   },
+   {
+    "label": "0.075 mg",
+    "amounts": [
+     0.075
+    ]
+   },
+   {
+    "label": "0.1 mg",
+    "amounts": [
+     0.1
+    ]
+   }
+  ],
+  "every": {
+   "kind": "weekdays",
+   "days": [
+    2,
+    5
+   ]
+  },
+  "treatment": "estradiol-patch",
+  "wear": "twice-weekly",
+  "bellyOnly": false,
+  "brandPath": "/brands/dotti",
+  "pricesPath": "/treatments/estradiol-patch"
+ },
+ {
+  "id": "lyllana",
+  "name": "Lyllana",
+  "group": "whole-body",
+  "form": "patch",
+  "doses": [
+   {
+    "label": "0.025 mg",
+    "amounts": [
+     0.025
+    ]
+   },
+   {
+    "label": "0.0375 mg",
+    "amounts": [
+     0.0375
+    ]
+   },
+   {
+    "label": "0.05 mg",
+    "amounts": [
+     0.05
+    ]
+   },
+   {
+    "label": "0.075 mg",
+    "amounts": [
+     0.075
+    ]
+   },
+   {
+    "label": "0.1 mg",
+    "amounts": [
+     0.1
+    ]
+   }
+  ],
+  "every": {
+   "kind": "weekdays",
+   "days": [
+    2,
+    5
+   ]
+  },
+  "treatment": "estradiol-patch",
+  "wear": "twice-weekly",
+  "bellyOnly": false,
+  "brandPath": "/brands/lyllana",
+  "pricesPath": "/treatments/estradiol-patch"
+ },
+ {
+  "id": "minivelle",
+  "name": "Minivelle",
+  "group": "whole-body",
+  "form": "patch",
+  "doses": [
+   {
+    "label": "0.025 mg",
+    "amounts": [
+     0.025
+    ]
+   },
+   {
+    "label": "0.0375 mg",
+    "amounts": [
+     0.0375
+    ]
+   },
+   {
+    "label": "0.05 mg",
+    "amounts": [
+     0.05
+    ]
+   },
+   {
+    "label": "0.075 mg",
+    "amounts": [
+     0.075
+    ]
+   },
+   {
+    "label": "0.1 mg",
+    "amounts": [
+     0.1
+    ]
+   }
+  ],
+  "every": {
+   "kind": "weekdays",
+   "days": [
+    2,
+    5
+   ]
+  },
+  "treatment": "estradiol-patch",
+  "wear": "twice-weekly",
+  "bellyOnly": false,
+  "brandPath": "/brands/minivelle",
+  "pricesPath": "/treatments/estradiol-patch"
+ },
+ {
+  "id": "climara",
+  "name": "Climara",
+  "group": "whole-body",
+  "form": "patch",
+  "doses": [
+   {
+    "label": "0.025 mg",
+    "amounts": [
+     0.025
+    ]
+   },
+   {
+    "label": "0.0375 mg",
+    "amounts": [
+     0.0375
+    ]
+   },
+   {
+    "label": "0.05 mg",
+    "amounts": [
+     0.05
+    ]
+   },
+   {
+    "label": "0.06 mg",
+    "amounts": [
+     0.06
+    ]
+   },
+   {
+    "label": "0.075 mg",
+    "amounts": [
+     0.075
+    ]
+   },
+   {
+    "label": "0.1 mg",
+    "amounts": [
+     0.1
+    ]
+   }
+  ],
+  "every": {
+   "kind": "weekdays",
+   "days": [
+    1
+   ]
+  },
+  "treatment": "estradiol-patch",
+  "wear": "weekly",
+  "bellyOnly": false,
+  "brandPath": "/brands/climara",
+  "pricesPath": "/treatments/estradiol-patch"
+ },
+ {
+  "id": "menostar",
+  "name": "Menostar",
+  "group": "whole-body",
+  "form": "patch",
+  "doses": [
+   {
+    "label": "14 mcg",
+    "amounts": [
+     14
+    ]
+   }
+  ],
+  "every": {
+   "kind": "weekdays",
+   "days": [
+    1
+   ]
+  },
+  "treatment": "estradiol-patch",
+  "wear": "weekly",
+  "bellyOnly": false,
+  "brandPath": "/brands/menostar",
+  "pricesPath": "/treatments/estradiol-patch"
+ },
+ {
+  "id": "divigel",
+  "name": "Divigel",
+  "group": "whole-body",
+  "form": "gel",
+  "doses": [
+   {
+    "label": "0.25 mg",
+    "amounts": [
+     0.25
+    ]
+   },
+   {
+    "label": "0.5 mg",
+    "amounts": [
+     0.5
+    ]
+   },
+   {
+    "label": "0.75 mg",
+    "amounts": [
+     0.75
+    ]
+   },
+   {
+    "label": "1 mg",
+    "amounts": [
+     1
+    ]
+   },
+   {
+    "label": "1.25 mg",
+    "amounts": [
+     1.25
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily"
+  },
+  "treatment": "estradiol-gel",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/divigel",
+  "pricesPath": "/treatments/estradiol-gel"
+ },
+ {
+  "id": "estrogel",
+  "name": "EstroGel",
+  "group": "whole-body",
+  "form": "gel",
+  "doses": [
+   {
+    "label": "0.75 mg a pump",
+    "amounts": [
+     0.75
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily"
+  },
+  "treatment": "estradiol-gel",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/estrogel",
+  "pricesPath": "/treatments/estradiol-gel"
+ },
+ {
+  "id": "elestrin",
+  "name": "Elestrin",
+  "group": "whole-body",
+  "form": "gel",
+  "doses": [
+   {
+    "label": "0.52 mg a pump",
+    "amounts": [
+     0.52
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily"
+  },
+  "treatment": "estradiol-gel",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/elestrin",
+  "pricesPath": "/treatments/estradiol-gel"
+ },
+ {
+  "id": "evamist",
+  "name": "Evamist",
+  "group": "whole-body",
+  "form": "spray",
+  "doses": [
+   {
+    "label": "1.53 mg a spray",
+    "amounts": [
+     1.53
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily"
+  },
+  "treatment": "estradiol-gel",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/evamist",
+  "pricesPath": "/treatments/estradiol-gel"
+ },
+ {
+  "id": "estradiol-tablets",
+  "name": "Estradiol tablets",
+  "group": "whole-body",
+  "form": "tablet",
+  "doses": [
+   {
+    "label": "0.5 mg",
+    "amounts": [
+     0.5
+    ]
+   },
+   {
+    "label": "1 mg",
+    "amounts": [
+     1
+    ]
+   },
+   {
+    "label": "2 mg",
+    "amounts": [
+     2
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily"
+  },
+  "treatment": "estradiol-pill",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": null,
+  "pricesPath": "/treatments/estradiol-pill"
+ },
+ {
+  "id": "premarin",
+  "name": "Premarin",
+  "group": "whole-body",
+  "form": "tablet",
+  "doses": [
+   {
+    "label": "0.3 mg",
+    "amounts": [
+     0.3
+    ]
+   },
+   {
+    "label": "0.45 mg",
+    "amounts": [
+     0.45
+    ]
+   },
+   {
+    "label": "0.625 mg",
+    "amounts": [
+     0.625
+    ]
+   },
+   {
+    "label": "0.9 mg",
+    "amounts": [
+     0.9
+    ]
+   },
+   {
+    "label": "1.25 mg",
+    "amounts": [
+     1.25
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily"
+  },
+  "treatment": "estradiol-pill",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/premarin",
+  "pricesPath": "/treatments/estradiol-pill"
+ },
+ {
+  "id": "femring",
+  "name": "Femring",
+  "group": "whole-body",
+  "form": "ring",
+  "doses": [
+   {
+    "label": "0.05 mg a day",
+    "amounts": [
+     0.05
+    ]
+   },
+   {
+    "label": "0.1 mg a day",
+    "amounts": [
+     0.1
+    ]
+   }
+  ],
+  "every": {
+   "kind": "every",
+   "days": 90
+  },
+  "treatment": null,
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/femring",
+  "pricesPath": "/brands/femring"
+ },
+ {
+  "id": "combipatch",
+  "name": "CombiPatch",
+  "group": "with-progestogen",
+  "form": "patch",
+  "doses": [
+   {
+    "label": "0.05 / 0.14 mg",
+    "amounts": [
+     0.05,
+     0.14
+    ]
+   },
+   {
+    "label": "0.05 / 0.25 mg",
+    "amounts": [
+     0.05,
+     0.25
+    ]
+   }
+  ],
+  "every": {
+   "kind": "weekdays",
+   "days": [
+    2,
+    5
+   ]
+  },
+  "treatment": "combined-hrt",
+  "wear": "twice-weekly",
+  "bellyOnly": true,
+  "brandPath": "/brands/combipatch",
+  "pricesPath": "/treatments/combined-hrt"
+ },
+ {
+  "id": "climara-pro",
+  "name": "Climara Pro",
+  "group": "with-progestogen",
+  "form": "patch",
+  "doses": [
+   {
+    "label": "0.045 / 0.015 mg",
+    "amounts": [
+     0.045,
+     0.015
+    ]
+   }
+  ],
+  "every": {
+   "kind": "weekdays",
+   "days": [
+    1
+   ]
+  },
+  "treatment": "combined-hrt",
+  "wear": "weekly",
+  "bellyOnly": false,
+  "brandPath": "/brands/climara-pro",
+  "pricesPath": "/treatments/combined-hrt"
+ },
+ {
+  "id": "prempro",
+  "name": "Prempro",
+  "group": "with-progestogen",
+  "form": "tablet",
+  "doses": [
+   {
+    "label": "0.3 / 1.5 mg",
+    "amounts": [
+     0.3,
+     1.5
+    ]
+   },
+   {
+    "label": "0.45 / 1.5 mg",
+    "amounts": [
+     0.45,
+     1.5
+    ]
+   },
+   {
+    "label": "0.625 / 2.5 mg",
+    "amounts": [
+     0.625,
+     2.5
+    ]
+   },
+   {
+    "label": "0.625 / 5 mg",
+    "amounts": [
+     0.625,
+     5
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily"
+  },
+  "treatment": "combined-hrt",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/prempro",
+  "pricesPath": "/treatments/combined-hrt"
+ },
+ {
+  "id": "activella",
+  "name": "Activella",
+  "group": "with-progestogen",
+  "form": "tablet",
+  "doses": [
+   {
+    "label": "0.5 / 0.1 mg",
+    "amounts": [
+     0.5,
+     0.1
+    ]
+   },
+   {
+    "label": "1 / 0.5 mg",
+    "amounts": [
+     1,
+     0.5
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily"
+  },
+  "treatment": "combined-hrt",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/activella",
+  "pricesPath": "/treatments/combined-hrt"
+ },
+ {
+  "id": "mimvey",
+  "name": "Mimvey",
+  "group": "with-progestogen",
+  "form": "tablet",
+  "doses": [
+   {
+    "label": "1 / 0.5 mg",
+    "amounts": [
+     1,
+     0.5
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily"
+  },
+  "treatment": "combined-hrt",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/mimvey",
+  "pricesPath": "/treatments/combined-hrt"
+ },
+ {
+  "id": "fyavolv",
+  "name": "Fyavolv",
+  "group": "with-progestogen",
+  "form": "tablet",
+  "doses": [
+   {
+    "label": "0.5 mg / 2.5 mcg",
+    "amounts": [
+     0.5,
+     2.5
+    ]
+   },
+   {
+    "label": "1 mg / 5 mcg",
+    "amounts": [
+     1,
+     5
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily"
+  },
+  "treatment": "combined-hrt",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/fyavolv",
+  "pricesPath": "/treatments/combined-hrt"
+ },
+ {
+  "id": "jinteli",
+  "name": "Jinteli",
+  "group": "with-progestogen",
+  "form": "tablet",
+  "doses": [
+   {
+    "label": "1 mg / 5 mcg",
+    "amounts": [
+     1,
+     5
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily"
+  },
+  "treatment": "combined-hrt",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/jinteli",
+  "pricesPath": "/treatments/combined-hrt"
+ },
+ {
+  "id": "angeliq",
+  "name": "Angeliq",
+  "group": "with-progestogen",
+  "form": "tablet",
+  "doses": [
+   {
+    "label": "0.5 / 0.25 mg",
+    "amounts": [
+     0.5,
+     0.25
+    ]
+   },
+   {
+    "label": "1 / 0.5 mg",
+    "amounts": [
+     1,
+     0.5
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily"
+  },
+  "treatment": "combined-hrt",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/angeliq",
+  "pricesPath": "/treatments/combined-hrt"
+ },
+ {
+  "id": "bijuva",
+  "name": "Bijuva",
+  "group": "with-progestogen",
+  "form": "capsule",
+  "doses": [
+   {
+    "label": "0.5 / 100 mg",
+    "amounts": [
+     0.5,
+     100
+    ]
+   },
+   {
+    "label": "1 / 100 mg",
+    "amounts": [
+     1,
+     100
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily",
+   "evening": true
+  },
+  "treatment": "combined-hrt",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/bijuva",
+  "pricesPath": "/treatments/combined-hrt"
+ },
+ {
+  "id": "duavee",
+  "name": "Duavee",
+  "group": "with-progestogen",
+  "form": "tablet",
+  "doses": [
+   {
+    "label": "0.45 / 20 mg",
+    "amounts": [
+     0.45,
+     20
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily"
+  },
+  "treatment": "combined-hrt",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/duavee",
+  "pricesPath": "/treatments/combined-hrt"
+ },
+ {
+  "id": "vagifem",
+  "name": "Vagifem",
+  "group": "vaginal",
+  "form": "insert",
+  "doses": [
+   {
+    "label": "10 mcg",
+    "amounts": [
+     10
+    ]
+   }
+  ],
+  "every": {
+   "kind": "weekdays",
+   "days": [
+    2,
+    5
+   ]
+  },
+  "treatment": "vaginal-estrogen",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/vagifem",
+  "pricesPath": "/treatments/vaginal-estrogen"
+ },
+ {
+  "id": "yuvafem",
+  "name": "Yuvafem",
+  "group": "vaginal",
+  "form": "insert",
+  "doses": [
+   {
+    "label": "10 mcg",
+    "amounts": [
+     10
+    ]
+   }
+  ],
+  "every": {
+   "kind": "weekdays",
+   "days": [
+    2,
+    5
+   ]
+  },
+  "treatment": "vaginal-estrogen",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/yuvafem",
+  "pricesPath": "/treatments/vaginal-estrogen"
+ },
+ {
+  "id": "imvexxy",
+  "name": "Imvexxy",
+  "group": "vaginal",
+  "form": "insert",
+  "doses": [
+   {
+    "label": "4 mcg",
+    "amounts": [
+     4
+    ]
+   },
+   {
+    "label": "10 mcg",
+    "amounts": [
+     10
+    ]
+   }
+  ],
+  "every": {
+   "kind": "weekdays",
+   "days": [
+    2,
+    5
+   ]
+  },
+  "treatment": "vaginal-estrogen",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/imvexxy",
+  "pricesPath": "/treatments/vaginal-estrogen"
+ },
+ {
+  "id": "estrace-cream",
+  "name": "Estrace cream",
+  "group": "vaginal",
+  "form": "cream",
+  "doses": [
+   {
+    "label": "0.1 mg/g",
+    "amounts": [
+     0.1
+    ]
+   }
+  ],
+  "every": {
+   "kind": "weekdays",
+   "days": [
+    2,
+    5
+   ]
+  },
+  "treatment": "vaginal-estrogen",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/estrace-cream",
+  "pricesPath": "/treatments/vaginal-estrogen"
+ },
+ {
+  "id": "premarin-cream",
+  "name": "Premarin cream",
+  "group": "vaginal",
+  "form": "cream",
+  "doses": [
+   {
+    "label": "0.625 mg/g",
+    "amounts": [
+     0.625
+    ]
+   }
+  ],
+  "every": {
+   "kind": "weekdays",
+   "days": [
+    2,
+    5
+   ]
+  },
+  "treatment": "vaginal-estrogen",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/premarin-cream",
+  "pricesPath": "/treatments/vaginal-estrogen"
+ },
+ {
+  "id": "estring",
+  "name": "Estring",
+  "group": "vaginal",
+  "form": "ring",
+  "doses": [
+   {
+    "label": "2 mg",
+    "amounts": [
+     2
+    ]
+   }
+  ],
+  "every": {
+   "kind": "every",
+   "days": 90
+  },
+  "treatment": "vaginal-estrogen",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/estring",
+  "pricesPath": "/treatments/vaginal-estrogen"
+ },
+ {
+  "id": "intrarosa",
+  "name": "Intrarosa (DHEA)",
+  "group": "vaginal",
+  "form": "insert",
+  "doses": [
+   {
+    "label": "6.5 mg",
+    "amounts": [
+     6.5
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily",
+   "evening": true
+  },
+  "treatment": null,
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/intrarosa",
+  "pricesPath": "/brands/intrarosa"
+ },
+ {
+  "id": "osphena",
+  "name": "Osphena (no hormone)",
+  "group": "vaginal",
+  "form": "tablet",
+  "doses": [
+   {
+    "label": "60 mg",
+    "amounts": [
+     60
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily"
+  },
+  "treatment": null,
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/osphena",
+  "pricesPath": "/brands/osphena"
+ },
+ {
+  "id": "veozah",
+  "name": "Veozah",
+  "group": "no-hormones",
+  "form": "tablet",
+  "doses": [
+   {
+    "label": "45 mg",
+    "amounts": [
+     45
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily"
+  },
+  "treatment": "fezolinetant",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": null,
+  "pricesPath": "/treatments/fezolinetant"
+ },
+ {
+  "id": "lynkuet",
+  "name": "Lynkuet",
+  "group": "no-hormones",
+  "form": "capsule",
+  "doses": [
+   {
+    "label": "120 mg (two 60 mg)",
+    "amounts": [
+     120
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily",
+   "evening": true
+  },
+  "treatment": "elinzanetant",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": null,
+  "pricesPath": "/treatments/elinzanetant"
+ },
+ {
+  "id": "brisdelle",
+  "name": "Brisdelle",
+  "group": "no-hormones",
+  "form": "capsule",
+  "doses": [
+   {
+    "label": "7.5 mg",
+    "amounts": [
+     7.5
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily",
+   "evening": true
+  },
+  "treatment": "paroxetine",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/brisdelle",
+  "pricesPath": "/treatments/paroxetine"
+ },
+ {
+  "id": "estradiol-patch-twice-weekly",
+  "name": "Estradiol patch, twice a week",
+  "group": "whole-body",
+  "form": "patch",
+  "doses": [
+   {
+    "label": "0.025 mg",
+    "amounts": [
+     0.025
+    ]
+   },
+   {
+    "label": "0.0375 mg",
+    "amounts": [
+     0.0375
+    ]
+   },
+   {
+    "label": "0.05 mg",
+    "amounts": [
+     0.05
+    ]
+   },
+   {
+    "label": "0.075 mg",
+    "amounts": [
+     0.075
+    ]
+   },
+   {
+    "label": "0.1 mg",
+    "amounts": [
+     0.1
+    ]
+   }
+  ],
+  "every": {
+   "kind": "weekdays",
+   "days": [
+    2,
+    5
+   ]
+  },
+  "treatment": "estradiol-patch",
+  "wear": "twice-weekly",
+  "bellyOnly": false,
+  "brandPath": null,
+  "pricesPath": "/treatments/estradiol-patch"
+ },
+ {
+  "id": "estradiol-patch-weekly",
+  "name": "Estradiol patch, once a week",
+  "group": "whole-body",
+  "form": "patch",
+  "doses": [
+   {
+    "label": "0.025 mg",
+    "amounts": [
+     0.025
+    ]
+   },
+   {
+    "label": "0.0375 mg",
+    "amounts": [
+     0.0375
+    ]
+   },
+   {
+    "label": "0.05 mg",
+    "amounts": [
+     0.05
+    ]
+   },
+   {
+    "label": "0.06 mg",
+    "amounts": [
+     0.06
+    ]
+   },
+   {
+    "label": "0.075 mg",
+    "amounts": [
+     0.075
+    ]
+   },
+   {
+    "label": "0.1 mg",
+    "amounts": [
+     0.1
+    ]
+   }
+  ],
+  "every": {
+   "kind": "weekdays",
+   "days": [
+    1
+   ]
+  },
+  "treatment": "estradiol-patch",
+  "wear": "weekly",
+  "bellyOnly": false,
+  "brandPath": null,
+  "pricesPath": "/treatments/estradiol-patch"
+ },
+ {
+  "id": "estradiol-gel-packets",
+  "name": "Estradiol gel packets",
+  "group": "whole-body",
+  "form": "gel",
+  "doses": [
+   {
+    "label": "0.25 mg",
+    "amounts": [
+     0.25
+    ]
+   },
+   {
+    "label": "0.5 mg",
+    "amounts": [
+     0.5
+    ]
+   },
+   {
+    "label": "0.75 mg",
+    "amounts": [
+     0.75
+    ]
+   },
+   {
+    "label": "1 mg",
+    "amounts": [
+     1
+    ]
+   },
+   {
+    "label": "1.25 mg",
+    "amounts": [
+     1.25
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily"
+  },
+  "treatment": "estradiol-gel",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": null,
+  "pricesPath": "/treatments/estradiol-gel"
+ },
+ {
+  "id": "progesterone",
+  "name": "Progesterone capsules",
+  "group": "progestogen",
+  "form": "capsule",
+  "doses": [
+   {
+    "label": "100 mg",
+    "amounts": [
+     100
+    ]
+   },
+   {
+    "label": "200 mg",
+    "amounts": [
+     200
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily",
+   "evening": true
+  },
+  "treatment": "progesterone",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": null,
+  "pricesPath": "/treatments/progesterone"
+ },
+ {
+  "id": "prometrium",
+  "name": "Prometrium",
+  "group": "progestogen",
+  "form": "capsule",
+  "doses": [
+   {
+    "label": "100 mg",
+    "amounts": [
+     100
+    ]
+   },
+   {
+    "label": "200 mg",
+    "amounts": [
+     200
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily",
+   "evening": true
+  },
+  "treatment": "progesterone",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": "/brands/prometrium",
+  "pricesPath": "/treatments/progesterone"
+ },
+ {
+  "id": "medroxyprogesterone",
+  "name": "Medroxyprogesterone (Provera)",
+  "group": "progestogen",
+  "form": "tablet",
+  "doses": [
+   {
+    "label": "2.5 mg",
+    "amounts": [
+     2.5
+    ]
+   },
+   {
+    "label": "5 mg",
+    "amounts": [
+     5
+    ]
+   },
+   {
+    "label": "10 mg",
+    "amounts": [
+     10
+    ]
+   }
+  ],
+  "every": {
+   "kind": "daily"
+  },
+  "treatment": null,
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": null,
+  "pricesPath": null
+ },
+ {
+  "id": "estradiol-vaginal-cream",
+  "name": "Estradiol vaginal cream",
+  "group": "vaginal",
+  "form": "cream",
+  "doses": [
+   {
+    "label": "0.1 mg/g",
+    "amounts": [
+     0.1
+    ]
+   }
+  ],
+  "every": {
+   "kind": "weekdays",
+   "days": [
+    2,
+    5
+   ]
+  },
+  "treatment": "vaginal-estrogen",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": null,
+  "pricesPath": "/treatments/vaginal-estrogen"
+ },
+ {
+  "id": "estradiol-vaginal-insert",
+  "name": "Estradiol vaginal insert",
+  "group": "vaginal",
+  "form": "insert",
+  "doses": [
+   {
+    "label": "10 mcg",
+    "amounts": [
+     10
+    ]
+   }
+  ],
+  "every": {
+   "kind": "weekdays",
+   "days": [
+    2,
+    5
+   ]
+  },
+  "treatment": "vaginal-estrogen",
+  "wear": null,
+  "bellyOnly": false,
+  "brandPath": null,
+  "pricesPath": "/treatments/vaginal-estrogen"
+ }
+]

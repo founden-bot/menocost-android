@@ -1,0 +1,1522 @@
+{
+ "version": 1,
+ "preferences": {
+  "discreet": false,
+  "locks": false,
+  "pastMenopause": true,
+  "askedForRating": "2026-12-01"
+ },
+ "uses": [
+  {
+   "id": "33333333-3333-4333-8333-000000000000",
+   "medicine": "11111111-1111-4111-8111-111111111111",
+   "due": "2026-10-29",
+   "slot": 0,
+   "at": "2026-10-29T14:05:00Z",
+   "skipped": false,
+   "spot": "Lower belly, left"
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000056",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-10-29",
+   "slot": 0,
+   "at": "2026-10-29T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000055",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-10-30",
+   "slot": 0,
+   "at": "2026-10-30T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000054",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-10-31",
+   "slot": 0,
+   "at": "2026-10-31T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000053",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-01",
+   "slot": 0,
+   "at": "2026-11-01T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "33333333-3333-4333-8333-000000000001",
+   "medicine": "11111111-1111-4111-8111-111111111111",
+   "due": "2026-11-02",
+   "slot": 0,
+   "at": "2026-11-02T14:05:00Z",
+   "skipped": false,
+   "spot": "Lower belly, right"
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000052",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-02",
+   "slot": 0,
+   "at": "2026-11-02T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000051",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-03",
+   "slot": 0,
+   "at": "2026-11-03T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000050",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-04",
+   "slot": 0,
+   "at": "2026-11-04T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "33333333-3333-4333-8333-000000000002",
+   "medicine": "11111111-1111-4111-8111-111111111111",
+   "due": "2026-11-05",
+   "slot": 0,
+   "at": "2026-11-05T14:05:00Z",
+   "skipped": false,
+   "spot": "Upper buttock, left"
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000049",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-05",
+   "slot": 0,
+   "at": "2026-11-05T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000048",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-06",
+   "slot": 0,
+   "at": "2026-11-06T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000047",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-07",
+   "slot": 0,
+   "at": "2026-11-07T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000046",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-08",
+   "slot": 0,
+   "at": "2026-11-08T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "33333333-3333-4333-8333-000000000003",
+   "medicine": "11111111-1111-4111-8111-111111111111",
+   "due": "2026-11-09",
+   "slot": 0,
+   "at": "2026-11-09T14:05:00Z",
+   "skipped": false,
+   "spot": "Upper buttock, right"
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000045",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-09",
+   "slot": 0,
+   "at": "2026-11-09T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000044",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-10",
+   "slot": 0,
+   "at": "2026-11-10T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000043",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-11",
+   "slot": 0,
+   "at": "2026-11-11T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "33333333-3333-4333-8333-000000000004",
+   "medicine": "11111111-1111-4111-8111-111111111111",
+   "due": "2026-11-12",
+   "slot": 0,
+   "at": "2026-11-12T14:05:00Z",
+   "skipped": false,
+   "spot": "Lower belly, left"
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000042",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-12",
+   "slot": 0,
+   "at": "2026-11-12T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000041",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-13",
+   "slot": 0,
+   "at": "2026-11-13T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000040",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-14",
+   "slot": 0,
+   "at": "2026-11-14T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000039",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-15",
+   "slot": 0,
+   "at": "2026-11-15T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "33333333-3333-4333-8333-000000000005",
+   "medicine": "11111111-1111-4111-8111-111111111111",
+   "due": "2026-11-16",
+   "slot": 0,
+   "at": "2026-11-16T14:05:00Z",
+   "skipped": false,
+   "spot": "Lower belly, right"
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000038",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-16",
+   "slot": 0,
+   "at": "2026-11-16T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000037",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-17",
+   "slot": 0,
+   "at": "2026-11-17T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000036",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-18",
+   "slot": 0,
+   "at": "2026-11-18T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "33333333-3333-4333-8333-000000000006",
+   "medicine": "11111111-1111-4111-8111-111111111111",
+   "due": "2026-11-19",
+   "slot": 0,
+   "at": "2026-11-19T14:05:00Z",
+   "skipped": false,
+   "spot": "Upper buttock, left"
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000035",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-19",
+   "slot": 0,
+   "at": "2026-11-19T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000034",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-20",
+   "slot": 0,
+   "at": "2026-11-20T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000033",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-21",
+   "slot": 0,
+   "at": "2026-11-21T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000032",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-22",
+   "slot": 0,
+   "at": "2026-11-22T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "33333333-3333-4333-8333-000000000007",
+   "medicine": "11111111-1111-4111-8111-111111111111",
+   "due": "2026-11-23",
+   "slot": 0,
+   "at": "2026-11-23T14:05:00Z",
+   "skipped": false,
+   "spot": "Upper buttock, right"
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000031",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-23",
+   "slot": 0,
+   "at": "2026-11-23T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000030",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-24",
+   "slot": 0,
+   "at": "2026-11-24T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000029",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-25",
+   "slot": 0,
+   "at": "2026-11-25T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "33333333-3333-4333-8333-000000000008",
+   "medicine": "11111111-1111-4111-8111-111111111111",
+   "due": "2026-11-26",
+   "slot": 0,
+   "at": "2026-11-26T14:05:00Z",
+   "skipped": false,
+   "spot": "Lower belly, left"
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000028",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-26",
+   "slot": 0,
+   "at": "2026-11-26T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000027",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-27",
+   "slot": 0,
+   "at": "2026-11-27T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000026",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-28",
+   "slot": 0,
+   "at": "2026-11-28T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000025",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-29",
+   "slot": 0,
+   "at": "2026-11-29T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "33333333-3333-4333-8333-000000000009",
+   "medicine": "11111111-1111-4111-8111-111111111111",
+   "due": "2026-11-30",
+   "slot": 0,
+   "at": "2026-11-30T14:05:00Z",
+   "skipped": false,
+   "spot": "Lower belly, right"
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000024",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-11-30",
+   "slot": 0,
+   "at": "2026-11-30T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000023",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-01",
+   "slot": 0,
+   "at": "2026-12-01T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000022",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-02",
+   "slot": 0,
+   "at": "2026-12-02T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "33333333-3333-4333-8333-000000000010",
+   "medicine": "11111111-1111-4111-8111-111111111111",
+   "due": "2026-12-03",
+   "slot": 0,
+   "at": "2026-12-03T14:05:00Z",
+   "skipped": false,
+   "spot": "Upper buttock, left"
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000021",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-03",
+   "slot": 0,
+   "at": "2026-12-03T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000020",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-04",
+   "slot": 0,
+   "at": "2026-12-04T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000019",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-05",
+   "slot": 0,
+   "at": "2026-12-05T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000018",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-06",
+   "slot": 0,
+   "at": "2026-12-06T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "33333333-3333-4333-8333-000000000011",
+   "medicine": "11111111-1111-4111-8111-111111111111",
+   "due": "2026-12-07",
+   "slot": 0,
+   "at": "2026-12-07T14:05:00Z",
+   "skipped": false,
+   "spot": "Upper buttock, right"
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000017",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-07",
+   "slot": 0,
+   "at": "2026-12-07T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000016",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-08",
+   "slot": 0,
+   "at": "2026-12-08T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000015",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-09",
+   "slot": 0,
+   "at": "2026-12-09T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "33333333-3333-4333-8333-000000000012",
+   "medicine": "11111111-1111-4111-8111-111111111111",
+   "due": "2026-12-10",
+   "slot": 0,
+   "at": "2026-12-10T14:05:00Z",
+   "skipped": false,
+   "spot": "Lower belly, left"
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000014",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-10",
+   "slot": 0,
+   "at": "2026-12-10T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000013",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-11",
+   "slot": 0,
+   "at": "2026-12-11T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000012",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-12",
+   "slot": 0,
+   "at": "2026-12-12T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000011",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-13",
+   "slot": 0,
+   "at": "2026-12-13T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "33333333-3333-4333-8333-000000000013",
+   "medicine": "11111111-1111-4111-8111-111111111111",
+   "due": "2026-12-14",
+   "slot": 0,
+   "at": "2026-12-14T14:05:00Z",
+   "skipped": false,
+   "spot": "Lower belly, right"
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000010",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-14",
+   "slot": 0,
+   "at": "2026-12-14T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000009",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-15",
+   "slot": 0,
+   "at": "2026-12-15T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000008",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-16",
+   "slot": 0,
+   "at": "2026-12-16T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "33333333-3333-4333-8333-000000000014",
+   "medicine": "11111111-1111-4111-8111-111111111111",
+   "due": "2026-12-17",
+   "slot": 0,
+   "at": "2026-12-17T14:05:00Z",
+   "skipped": false,
+   "spot": "Upper buttock, left"
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000007",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-17",
+   "slot": 0,
+   "at": "2026-12-17T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000006",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-18",
+   "slot": 0,
+   "at": "2026-12-18T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000005",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-19",
+   "slot": 0,
+   "at": "2026-12-19T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000004",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-20",
+   "slot": 0,
+   "at": "2026-12-20T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "33333333-3333-4333-8333-000000000015",
+   "medicine": "11111111-1111-4111-8111-111111111111",
+   "due": "2026-12-21",
+   "slot": 0,
+   "at": "2026-12-21T14:05:00Z",
+   "skipped": false,
+   "spot": "Upper buttock, right"
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000003",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-21",
+   "slot": 0,
+   "at": "2026-12-21T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000002",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-22",
+   "slot": 0,
+   "at": "2026-12-22T20:10:00Z",
+   "skipped": false
+  },
+  {
+   "id": "44444444-4444-4444-8444-000000000001",
+   "medicine": "22222222-2222-4222-8222-222222222222",
+   "due": "2026-12-23",
+   "slot": 0,
+   "at": "2026-12-23T20:10:00Z",
+   "skipped": false
+  }
+ ],
+ "days": [
+  {
+   "day": "2026-10-10",
+   "mild": 2,
+   "moderate": 4,
+   "severe": 1,
+   "nightSweats": 2,
+   "levels": {
+    "sleep": 3,
+    "mood": 2,
+    "fog": 2,
+    "joints": 2,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-10-12",
+   "mild": 3,
+   "moderate": 4,
+   "severe": 0,
+   "nightSweats": 3,
+   "levels": {
+    "sleep": 2,
+    "mood": 2,
+    "fog": 1,
+    "joints": 1,
+    "anxiety": 2
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-10-14",
+   "mild": 2,
+   "moderate": 3,
+   "severe": 1,
+   "nightSweats": 1,
+   "levels": {
+    "sleep": 2,
+    "mood": 2,
+    "fog": 2,
+    "joints": 2,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-10-17",
+   "mild": 1,
+   "moderate": 4,
+   "severe": 2,
+   "nightSweats": 1,
+   "levels": {
+    "sleep": 3,
+    "mood": 1,
+    "fog": 1,
+    "joints": 1,
+    "anxiety": 2
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-10-18",
+   "mild": 4,
+   "moderate": 5,
+   "severe": 2,
+   "nightSweats": 2,
+   "levels": {
+    "sleep": 2,
+    "mood": 1,
+    "fog": 2,
+    "joints": 1,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-10-19",
+   "mild": 2,
+   "moderate": 4,
+   "severe": 1,
+   "nightSweats": 1,
+   "levels": {
+    "sleep": 2,
+    "mood": 2,
+    "fog": 2,
+    "joints": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-10-20",
+   "mild": 2,
+   "moderate": 4,
+   "severe": 0,
+   "nightSweats": 3,
+   "levels": {
+    "sleep": 1,
+    "mood": 2,
+    "fog": 2,
+    "joints": 1,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-10-21",
+   "mild": 2,
+   "moderate": 4,
+   "severe": 3,
+   "nightSweats": 2,
+   "levels": {
+    "sleep": 2,
+    "mood": 1,
+    "fog": 2,
+    "joints": 2,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-10-22",
+   "mild": 2,
+   "moderate": 5,
+   "severe": 0,
+   "nightSweats": 2,
+   "levels": {
+    "sleep": 2,
+    "mood": 2,
+    "fog": 2,
+    "joints": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-10-23",
+   "mild": 2,
+   "moderate": 5,
+   "severe": 1,
+   "nightSweats": 3,
+   "levels": {
+    "sleep": 2,
+    "mood": 1,
+    "fog": 2,
+    "joints": 2,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-10-24",
+   "mild": 1,
+   "moderate": 4,
+   "severe": 1,
+   "nightSweats": 1,
+   "levels": {
+    "sleep": 2,
+    "mood": 2,
+    "fog": 1,
+    "joints": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-10-26",
+   "mild": 2,
+   "moderate": 4,
+   "severe": 1,
+   "nightSweats": 2,
+   "levels": {
+    "sleep": 2,
+    "mood": 2,
+    "joints": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-10-28",
+   "mild": 2,
+   "moderate": 4,
+   "severe": 2,
+   "nightSweats": 3,
+   "levels": {
+    "sleep": 3,
+    "mood": 2,
+    "fog": 2,
+    "joints": 1,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-10-29",
+   "mild": 3,
+   "moderate": 2,
+   "severe": 1,
+   "nightSweats": 2,
+   "levels": {
+    "sleep": 2,
+    "mood": 2,
+    "fog": 2,
+    "joints": 1,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-01",
+   "mild": 2,
+   "moderate": 4,
+   "severe": 2,
+   "nightSweats": 3,
+   "levels": {
+    "sleep": 2,
+    "mood": 3,
+    "fog": 1,
+    "joints": 1,
+    "anxiety": 2
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-02",
+   "mild": 3,
+   "moderate": 5,
+   "severe": 0,
+   "nightSweats": 2,
+   "levels": {
+    "sleep": 2,
+    "mood": 2,
+    "fog": 1,
+    "joints": 1,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-03",
+   "mild": 0,
+   "moderate": 4,
+   "severe": 1,
+   "nightSweats": 1,
+   "levels": {
+    "sleep": 2,
+    "mood": 3,
+    "fog": 3,
+    "joints": 1,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-06",
+   "mild": 4,
+   "moderate": 2,
+   "severe": 2,
+   "nightSweats": 1,
+   "levels": {
+    "sleep": 2,
+    "mood": 1,
+    "fog": 2,
+    "joints": 2,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-07",
+   "mild": 1,
+   "moderate": 2,
+   "severe": 1,
+   "nightSweats": 2,
+   "levels": {
+    "sleep": 2,
+    "mood": 2,
+    "fog": 1,
+    "joints": 2,
+    "anxiety": 2
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-08",
+   "mild": 2,
+   "moderate": 4,
+   "severe": 0,
+   "nightSweats": 3,
+   "levels": {
+    "sleep": 2,
+    "mood": 2,
+    "fog": 1,
+    "joints": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-09",
+   "mild": 2,
+   "moderate": 4,
+   "severe": 2,
+   "nightSweats": 2,
+   "levels": {
+    "sleep": 1,
+    "mood": 2,
+    "fog": 2,
+    "joints": 1,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-10",
+   "mild": 2,
+   "moderate": 3,
+   "severe": 2,
+   "nightSweats": 1,
+   "levels": {
+    "sleep": 1,
+    "mood": 2,
+    "fog": 1,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-11",
+   "mild": 2,
+   "moderate": 3,
+   "severe": 2,
+   "nightSweats": 1,
+   "levels": {
+    "sleep": 2,
+    "mood": 1,
+    "fog": 2,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-12",
+   "mild": 0,
+   "moderate": 2,
+   "severe": 0,
+   "nightSweats": 2,
+   "levels": {
+    "sleep": 1,
+    "mood": 2,
+    "fog": 2,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-13",
+   "mild": 1,
+   "moderate": 3,
+   "severe": 0,
+   "nightSweats": 0,
+   "levels": {
+    "sleep": 1,
+    "mood": 1,
+    "fog": 2,
+    "joints": 1,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-14",
+   "mild": 2,
+   "moderate": 3,
+   "severe": 1,
+   "nightSweats": 2,
+   "levels": {
+    "sleep": 2,
+    "mood": 1,
+    "fog": 2
+   },
+   "bleeding": "none",
+   "note": "Bedroom too warm, awake at 3"
+  },
+  {
+   "day": "2026-11-15",
+   "mild": 2,
+   "moderate": 2,
+   "severe": 1,
+   "nightSweats": 1,
+   "levels": {
+    "sleep": 1,
+    "mood": 1,
+    "fog": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-16",
+   "mild": 2,
+   "moderate": 2,
+   "severe": 0,
+   "nightSweats": 1,
+   "levels": {
+    "sleep": 1,
+    "fog": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-17",
+   "mild": 2,
+   "moderate": 2,
+   "severe": 0,
+   "nightSweats": 2,
+   "levels": {
+    "sleep": 2,
+    "mood": 1,
+    "fog": 1,
+    "joints": 1,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-18",
+   "mild": 2,
+   "moderate": 4,
+   "severe": 0,
+   "nightSweats": 2,
+   "levels": {
+    "sleep": 1,
+    "mood": 1,
+    "fog": 1,
+    "joints": 2
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-19",
+   "mild": 2,
+   "moderate": 2,
+   "severe": 2,
+   "nightSweats": 2,
+   "levels": {
+    "sleep": 2,
+    "mood": 1,
+    "joints": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-20",
+   "mild": 3,
+   "moderate": 3,
+   "severe": 1,
+   "nightSweats": 0,
+   "levels": {
+    "sleep": 1,
+    "mood": 1,
+    "fog": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-22",
+   "mild": 2,
+   "moderate": 2,
+   "severe": 0,
+   "nightSweats": 2,
+   "levels": {
+    "sleep": 2,
+    "mood": 1,
+    "fog": 1,
+    "joints": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-23",
+   "mild": 1,
+   "moderate": 2,
+   "severe": 2,
+   "nightSweats": 1,
+   "levels": {
+    "sleep": 2,
+    "mood": 1,
+    "joints": 1,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-24",
+   "mild": 1,
+   "moderate": 0,
+   "severe": 0,
+   "nightSweats": 1,
+   "levels": {
+    "sleep": 2,
+    "mood": 1,
+    "fog": 2,
+    "joints": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-25",
+   "mild": 1,
+   "moderate": 2,
+   "severe": 0,
+   "nightSweats": 2,
+   "levels": {
+    "sleep": 1,
+    "mood": 1,
+    "fog": 1,
+    "joints": 1,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-26",
+   "mild": 1,
+   "moderate": 2,
+   "severe": 0,
+   "nightSweats": 1,
+   "levels": {
+    "sleep": 1,
+    "mood": 1,
+    "fog": 1,
+    "joints": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-27",
+   "mild": 1,
+   "moderate": 1,
+   "severe": 0,
+   "nightSweats": 1,
+   "levels": {
+    "sleep": 2,
+    "mood": 2,
+    "fog": 1,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-28",
+   "mild": 1,
+   "moderate": 2,
+   "severe": 1,
+   "nightSweats": 2,
+   "levels": {
+    "mood": 2
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-29",
+   "mild": 0,
+   "moderate": 1,
+   "severe": 1,
+   "nightSweats": 1,
+   "levels": {
+    "sleep": 1,
+    "mood": 1,
+    "fog": 1,
+    "joints": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-11-30",
+   "mild": 0,
+   "moderate": 1,
+   "severe": 3,
+   "nightSweats": 0,
+   "levels": {
+    "sleep": 1,
+    "mood": 1,
+    "joints": 2,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-12-02",
+   "mild": 1,
+   "moderate": 1,
+   "severe": 1,
+   "nightSweats": 1,
+   "levels": {
+    "sleep": 1,
+    "fog": 1,
+    "joints": 1,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-12-05",
+   "mild": 0,
+   "moderate": 1,
+   "severe": 0,
+   "nightSweats": 0,
+   "levels": {
+    "sleep": 1,
+    "mood": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-12-06",
+   "mild": 1,
+   "moderate": 0,
+   "severe": 0,
+   "nightSweats": 0,
+   "levels": {
+    "sleep": 2,
+    "joints": 1,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-12-07",
+   "mild": 0,
+   "moderate": 2,
+   "severe": 0,
+   "nightSweats": 0,
+   "levels": {
+    "fog": 1,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-12-09",
+   "mild": 0,
+   "moderate": 0,
+   "severe": 0,
+   "nightSweats": 0,
+   "levels": {
+    "joints": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-12-11",
+   "mild": 1,
+   "moderate": 0,
+   "severe": 0,
+   "nightSweats": 0,
+   "levels": {
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-12-12",
+   "mild": 0,
+   "moderate": 1,
+   "severe": 0,
+   "nightSweats": 0,
+   "levels": {
+    "sleep": 1
+   },
+   "bleeding": "none",
+   "note": "Bedroom too warm, awake at 3"
+  },
+  {
+   "day": "2026-12-13",
+   "mild": 1,
+   "moderate": 1,
+   "severe": 0,
+   "nightSweats": 0,
+   "levels": {
+    "sleep": 1,
+    "joints": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-12-14",
+   "mild": 0,
+   "moderate": 1,
+   "severe": 1,
+   "nightSweats": 0,
+   "levels": {
+    "sleep": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-12-15",
+   "mild": 0,
+   "moderate": 0,
+   "severe": 1,
+   "nightSweats": 1,
+   "levels": {
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-12-16",
+   "mild": 1,
+   "moderate": 0,
+   "severe": 1,
+   "nightSweats": 0,
+   "levels": {
+    "mood": 1,
+    "fog": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-12-17",
+   "mild": 0,
+   "moderate": 0,
+   "severe": 1,
+   "nightSweats": 0,
+   "levels": {
+    "sleep": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-12-18",
+   "mild": 1,
+   "moderate": 0,
+   "severe": 1,
+   "nightSweats": 0,
+   "levels": {
+    "sleep": 1,
+    "mood": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-12-19",
+   "mild": 1,
+   "moderate": 1,
+   "severe": 0,
+   "nightSweats": 1,
+   "levels": {
+    "mood": 2
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-12-20",
+   "mild": 0,
+   "moderate": 2,
+   "severe": 1,
+   "nightSweats": 0,
+   "levels": {
+    "fog": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-12-21",
+   "mild": 1,
+   "moderate": 0,
+   "severe": 1,
+   "nightSweats": 0,
+   "levels": {
+    "sleep": 2,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  },
+  {
+   "day": "2026-12-23",
+   "mild": 0,
+   "moderate": 0,
+   "severe": 0,
+   "nightSweats": 1,
+   "levels": {
+    "mood": 1,
+    "fog": 1,
+    "anxiety": 1
+   },
+   "bleeding": "none",
+   "note": ""
+  }
+ ],
+ "medicines": [
+  {
+   "id": "11111111-1111-4111-8111-111111111111",
+   "catalogID": "vivelle-dot",
+   "name": "Vivelle-Dot",
+   "strength": "0.025 mg",
+   "amounts": [
+    0.025
+   ],
+   "form": "patch",
+   "schedule": {
+    "weekdays": {
+     "_0": [
+      2,
+      5
+     ]
+    }
+   },
+   "times": [
+    {
+     "hour": 9,
+     "minute": 0
+    }
+   ],
+   "startedOn": "2026-10-29",
+   "reminds": true,
+   "spots": [
+    "Lower belly, left",
+    "Lower belly, right",
+    "Upper buttock, left",
+    "Upper buttock, right"
+   ],
+   "supply": {
+    "units": 3,
+    "asOf": "2026-12-22T09:00:00Z",
+    "perUse": 1,
+    "warnDays": 7
+   },
+   "payment": {
+    "usd": 95,
+    "days": 28
+   }
+  },
+  {
+   "id": "22222222-2222-4222-8222-222222222222",
+   "catalogID": "progesterone",
+   "name": "Progesterone capsules",
+   "strength": "100 mg",
+   "amounts": [
+    100
+   ],
+   "form": "capsule",
+   "schedule": {
+    "daily": {}
+   },
+   "times": [
+    {
+     "hour": 21,
+     "minute": 0
+    }
+   ],
+   "startedOn": "2026-10-29",
+   "reminds": true,
+   "spots": [],
+   "supply": {
+    "units": 26,
+    "asOf": "2026-12-24T09:00:00Z",
+    "perUse": 1,
+    "warnDays": 7
+   },
+   "payment": {
+    "usd": 24,
+    "days": 30
+   }
+  }
+ ]
+}
