@@ -19,7 +19,7 @@ const PHONE = [
   ["today", "Your patch day, and which spot is next"],
   ["refills", "Price and stock today, before you run out"],
   ["symptoms", "Hot flashes before and after a change"],
-  ["log", "Log a day in about 20 seconds"],
+  ["log-store", "Log a day in about 20 seconds"],
   ["report", "A report to take to your visit"],
   ["medicine", "Every patch day, and where it was"],
 ].filter(([f]) => existsSync(`${raw}/${f}.png`));

@@ -276,6 +276,9 @@ if MODE == "screens":
         tap(tab)
         if tab == "Refills": find(re.compile(r"^In stock|^Out of stock"), 40)
         if tab == "Symptoms":
+            # A day being logged, for the store: here the phone's own bar is quiet, which the other walk's is not.
+            tap("One more: Moderate", 3); tap("One more: Night sweats", 2)
+            to_top(); shot("log-store")
             tap("History"); tap("90 days"); find("in the last two weeks")
         shot(name)
     tap("More")
