@@ -10,7 +10,6 @@ if [ "$MODE" = screens ]; then
   sleep 3
   adb root; adb wait-for-device; sleep 2
   adb shell am force-stop com.menocost.app
-  adb shell pm grant com.menocost.app android.permission.POST_NOTIFICATIONS
   adb shell settings put global auto_time 0
   adb push app/src/test/resources/screens.json /data/local/tmp/records.json
   DIR=/data/user/0/com.menocost.app/files

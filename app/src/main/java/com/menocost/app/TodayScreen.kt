@@ -38,10 +38,16 @@ fun TodayScreen(model: Model) {
                 MainButton("Add a medicine") { model.open(Place.Add) }
             }
         } else {
-            if (model.allowed == false && r.medicines.any { it.reminds }) Card {
-                Heading("Reminders are off for this app")
-                Soft("Android is not letting MenoCost send notifications, so nothing will ring.")
-                QuietButton("Open Settings") { activity?.openNotificationSettings() }
+            if (model.allowed != true && r.medicines.any { it.reminds }) Card {
+                if (model.allowed == false) {
+                    Heading("Reminders are off for this app")
+                    Soft("Android is not letting MenoCost send notifications, so nothing will ring.")
+                    QuietButton("Open Settings") { activity?.openNotificationSettings() }
+                } else {
+                    Heading("Reminders are not on yet")
+                    Soft("Your records are here, and this phone still has to be allowed to remind you.")
+                    QuietButton("Allow reminders") { model.ask() }
+                }
             }
             if (items.isEmpty()) Card(gap = 2.dp) {
                 Heading("Nothing due today")

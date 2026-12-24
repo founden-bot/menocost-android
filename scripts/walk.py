@@ -266,7 +266,12 @@ if MODE == "flow":
 
 if MODE == "screens":
     # Ten weeks of a made-up woman, the same the iPhone pictures show (app/src/test/resources/screens.json).
-    start("Next spot")
+    # Records that came back from a backup: no welcome, and the phone is asked about reminders again.
+    start("Reminders are not on yet")
+    tap("Allow reminders")
+    tap(re.compile("^Allow$"))
+    find("Next spot")
+    gone("Reminders are not on yet")
     for tab, name in (("Today", "today"), ("Symptoms", "symptoms"), ("Refills", "refills")):
         tap(tab)
         if tab == "Refills": find(re.compile(r"^In stock|^Out of stock"), 40)

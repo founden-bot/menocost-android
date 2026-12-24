@@ -41,7 +41,8 @@ class Model(app: Application) : AndroidViewModel(app) {
     /** Read again each time the app comes back, which may be another day. */
     var today: LocalDate by mutableStateOf(livedToday())
         private set
-    var welcomed by mutableStateOf(kept.getBoolean("welcomed", false))
+    /** A phone whose records came back from a backup is not a new one. */
+    var welcomed by mutableStateOf(kept.getBoolean("welcomed", false) || store.records.run { medicines.isNotEmpty() || days.isNotEmpty() })
         private set
     /** Null until she was asked. */
     var allowed by mutableStateOf<Boolean?>(null)
