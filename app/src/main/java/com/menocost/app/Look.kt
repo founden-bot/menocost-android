@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.WindowInsetsSides
+import androidx.compose.foundation.layout.add
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
@@ -66,6 +67,8 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ColorFilter
 import androidx.compose.ui.input.nestedscroll.nestedScroll
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
@@ -77,6 +80,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.coerceAtLeast
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
@@ -108,11 +112,16 @@ private val Type = Typography().run {
 @Composable
 fun AppTheme(content: @Composable () -> Unit) = MaterialTheme(colorScheme = if (isSystemInDarkTheme()) Dark else Light, typography = Type, content = content)
 
+/** The widest a page of cards gets. */
+private val COLUMN = 640.dp
+
 /** One screen: its title, and its cards under each other. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun Page(title: String, back: (() -> Unit)? = null, actions: @Composable RowScope.() -> Unit = {}, content: @Composable ColumnScope.() -> Unit) {
     val bar = TopAppBarDefaults.pinnedScrollBehavior()
+    // On a tablet the title stands over its column, not at the screen's far edge.
+    val beside = ((with(LocalDensity.current) { LocalWindowInfo.current.containerSize.width.toDp() } - COLUMN) / 2).coerceAtLeast(0.dp)
     Scaffold(
         modifier = Modifier.nestedScroll(bar.nestedScrollConnection),
         contentWindowInsets = WindowInsets(0),
@@ -120,7 +129,7 @@ fun Page(title: String, back: (() -> Unit)? = null, actions: @Composable RowScop
             TopAppBar(
                 title = { Text(title, maxLines = 1, overflow = TextOverflow.Ellipsis, fontWeight = FontWeight.SemiBold) },
                 navigationIcon = { if (back != null) IconButton(onClick = back) { Icon(painterResource(R.drawable.ic_back), "Back") } },
-                actions = actions, scrollBehavior = bar,
+                actions = actions, scrollBehavior = bar, windowInsets = TopAppBarDefaults.windowInsets.add(WindowInsets(left = beside, right = beside)),
                 colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background, scrolledContainerColor = MaterialTheme.colorScheme.surfaceContainer),
             )
         },
@@ -131,7 +140,7 @@ fun Page(title: String, back: (() -> Unit)? = null, actions: @Composable RowScop
             contentAlignment = Alignment.TopCenter,
         ) {
             Column(
-                Modifier.widthIn(max = 640.dp).fillMaxSize().verticalScroll(rememberScrollState()).padding(start = 16.dp, end = 16.dp, top = 4.dp, bottom = 32.dp),
+                Modifier.widthIn(max = COLUMN).fillMaxSize().verticalScroll(rememberScrollState()).padding(start = 16.dp, end = 16.dp, top = 4.dp, bottom = 32.dp),
                 verticalArrangement = Arrangement.spacedBy(16.dp), content = content,
             )
         }
@@ -192,7 +201,7 @@ fun QuietButton(words: String, modifier: Modifier = Modifier, danger: Boolean = 
 /** Words that do something, in the page's own ink. */
 @Composable
 fun PlainButton(words: String, modifier: Modifier = Modifier, danger: Boolean = false, onClick: () -> Unit) = TextButton(
-    onClick, modifier, contentPadding = PaddingValues(horizontal = 4.dp, vertical = 8.dp),
+    onClick, modifier, contentPadding = PaddingValues(end = 8.dp, top = 8.dp, bottom = 8.dp),
     colors = ButtonDefaults.textButtonColors(contentColor = if (danger) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurfaceVariant),
 ) { Text(words) }
 

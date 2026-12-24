@@ -165,8 +165,10 @@ private fun HotFlashChart(days: List<SymptomDay>, starts: List<Pair<LocalDate, S
     val said = "Hot flashes a day from ${from.short} to ${today.short}: ${figure(days.map { it.hotFlashes }.average())} on average, $most at most."
     Canvas(Modifier.fillMaxWidth().height(210.dp).padding(top = 4.dp).semantics { contentDescription = said }) {
         val left = 24.dp.toPx()
-        val head = if (starts.isEmpty()) 6.dp.toPx() else 18.dp.toPx()
-        val foot = size.height - 20.dp.toPx()
+        // The words grow with the phone's own text size, and the chart makes room for them.
+        val words = measurer.measure("0", small).size.height
+        val head = if (starts.isEmpty()) words / 2f + 1.dp.toPx() else words * 1.5f + 2.dp.toPx()
+        val foot = size.height - words - 6.dp.toPx()
         val count = from.daysTo(today) + 1
         val slot = (size.width - left) / count
         fun y(n: Int) = foot - (foot - head) * n / top

@@ -21,7 +21,6 @@ const PHONE = [
   ["symptoms", "Hot flashes before and after a change"],
   ["log", "Log a day in about 20 seconds"],
   ["report", "A report to take to your visit"],
-  ["reminder", "Reminders that can keep it private"],
   ["medicine", "Every patch day, and where it was"],
 ].filter(([f]) => existsSync(`${raw}/${f}.png`));
 const pages = [
