@@ -1,8 +1,10 @@
-"""Writes store/listing.json, everything Google Play's console asks about the app: make_listing.py   (the words live here)"""
+"""Writes store/listing.json, everything Google Play's console asks about the app: make_listing.py   (the words live here)
+   Name and first lines use what women type there, from Google Play's own completions (24 Dec 2026): "menopause tracker",
+   "perimenopause tracker", "hrt tracker", "hrt patch reminder", "hot flash tracker". ranks.py reads where that puts us."""
 import json, pathlib
-FULL = """Keep your estrogen patch days, pills and gels on schedule, see how your menopause symptoms change, and know what a refill costs today.
+FULL = """A menopause and perimenopause tracker for women on HRT: keep your estrogen patch days, pills and gels on schedule, see how your symptoms change, and know what a refill costs today.
 
-PATCH DAYS AND DOSES
+HRT PATCH REMINDER
 • Reminders for an estrogen patch changed once or twice a week, a pill every night, a gel, a cream, an insert or a ring
 • The next spot to use, so each one rests for at least a week
 • A patch you missed stays on the list until you change it
@@ -14,7 +16,7 @@ REFILLS
 • What you pay now, set beside it for the same number of days
 
 MENOPAUSE SYMPTOM TRACKER
-• A hot flash log by mild, moderate and severe, with night sweats, sleep, mood, joints, bleeding and more
+• A hot flash tracker by mild, moderate and severe, with night sweats, sleep, mood, joints, bleeding and more
 • Charts for 30 days, 90 days or a year, with a line on the day a medicine started
 • A report for your visit: 90 days on paper or as a PDF
 
@@ -43,8 +45,8 @@ Privacy: everything the person logs stays in one file on the phone. The app's on
 "Compare all prices" opens menocost.com, our own price comparison site, in the person's browser. The website menocost.com and this app belong to the same company, O-mega Enterprise, Inc."""
 LISTING = {
     "package": "com.menocost.app",
-    "title": "HRT Patch & Menopause Tracker",
-    "shortDescription": "Estrogen patch reminder, hot flash log, and today's refill price and stock",
+    "title": "Menopause & HRT Patch Tracker",
+    "shortDescription": "Perimenopause and hot flash tracker, HRT patch reminder, today's refill price",
     "fullDescription": FULL,
     "language": "en-US",
     "category": "Health & Fitness",

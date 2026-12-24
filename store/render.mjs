@@ -3,7 +3,7 @@
  * The icon, the wide picture, the phone's screens under one line each, and the tablet screens as they are.
  */
 import { createRequire } from "node:module";
-import { copyFileSync, existsSync, mkdirSync, readFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync } from "node:fs";
 const TOOLS = `${process.env.HOME}/.founden-tools`;
 process.env.PLAYWRIGHT_BROWSERS_PATH ??= `${TOOLS}/browsers`;
 const { chromium } = createRequire(`${TOOLS}/node_modules/`)("playwright");
@@ -35,8 +35,13 @@ const page = await browser.newPage();
 for (const [name, width, height, html] of pages) {
   await page.setViewportSize({ width, height });
   await page.setContent(`<!doctype html><meta charset=utf-8>${html}`, { waitUntil: "load" });
-  await page.screenshot({ path: `${out}/${name}.png` });
+  await page.screenshot(name.startsWith("icon") ? { path: `${out}/${name}.png` } : { path: `${out}/${name}.jpg`, type: "jpeg", quality: 92 });
+}
+for (const [size, width, height] of [["tablet7", 1200, 1920], ["tablet10", 1600, 2560]]) for (const [i, f] of ["today", "refills", "symptoms"].entries()) {
+  if (!existsSync(`${raw}/${size}-${f}.png`)) continue;
+  await page.setViewportSize({ width, height });
+  await page.setContent(`<body style="margin:0"><img src="${img(`${size}-${f}`)}" style="display:block;width:100%">`, { waitUntil: "load" });
+  await page.screenshot({ path: `${out}/${size}-${i + 1}-${f}.jpg`, type: "jpeg", quality: 92 });
 }
 await browser.close();
-for (const size of ["tablet7", "tablet10"]) for (const f of ["today", "symptoms", "refills"]) if (existsSync(`${raw}/${size}-${f}.png`)) copyFileSync(`${raw}/${size}-${f}.png`, `${out}/${size}-${f}.png`);
 console.log(pages.map((p) => p[0]).join(" "));
