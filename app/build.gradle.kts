@@ -43,6 +43,8 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.1")
     implementation("androidx.core:core-ktx:1.20.0")
     implementation("com.google.android.play:review:2.0.2")
+    // The review library asks for a Fragment from 2019, which breaks the permission question; the app itself uses none.
+    constraints { implementation("androidx.fragment:fragment:1.9.2") }
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
     testImplementation("junit:junit:4.13.2")
 }

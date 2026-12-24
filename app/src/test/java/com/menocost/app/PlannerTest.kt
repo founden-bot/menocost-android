@@ -161,7 +161,7 @@ class PlannerTest {
         val m = pill(times = 2).copy(supply = Supply(30, today.at(0)))
         assertEquals(today.plus(14), Planner.lastCovered(m, emptyList(), today))
         assertEquals("28 used in 7 days, 2 left over", today.plus(6), Planner.lastCovered(m.copy(supply = m.supply!!.copy(perUse = 2)), emptyList(), today))
-        assertEquals(today.plus(-1), Planner.lastCovered(m.copy(supply = m.supply!!.copy(units = 0)), emptyList(), today))
+        assertEquals(today.plus(-1), Planner.lastCovered(m.copy(supply = m.supply.copy(units = 0)), emptyList(), today))
     }
 
     @Test fun aRingInTheDrawerCoversNinetyDays() {
