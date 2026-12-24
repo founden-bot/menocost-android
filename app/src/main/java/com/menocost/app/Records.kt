@@ -179,7 +179,7 @@ data class Medicine(
 ) {
     val title get() = if (strength.isEmpty()) name else "$name $strength"
     /** The pack a pharmacy usually fills it in: 8 patches changed twice a week, 4 changed once, 1 ring, else 30. */
-    val usualPack get() = when (form) {
+    val usualPack: Int get() = when (form) {
         Form.Patch -> if (schedule is Schedule.Weekdays && schedule.days.size < 2) 4 else 8
         Form.Ring, Form.Injection -> 1
         Form.Insert -> if (schedule == Schedule.Daily) 28 else 8
