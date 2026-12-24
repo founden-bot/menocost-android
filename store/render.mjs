@@ -21,7 +21,7 @@ const PHONE = [
   ["symptoms", "Hot flashes before and after a change"],
   ["log-store", "Log a day in about 20 seconds"],
   ["report", "A report to take to your visit"],
-  ["medicine", "Every patch day, and where it was"],
+  ["medicine-store", "Every patch day, and where it was"],
 ].filter(([f]) => existsSync(`${raw}/${f}.png`));
 const pages = [
   ["icon-512", 512, 512, `<style>${base}svg{width:512px;height:512px;display:block}</style><svg viewBox="4 4 24 24"><path fill="#fff" d="${MARK}"/></svg>`],

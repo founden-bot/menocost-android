@@ -286,6 +286,12 @@ if MODE == "screens":
     find("Page 1 of the report")
     shot("report")
     back()
+    tap("Today")
+    tap("Vivelle-Dot 0.025 mg", last=True)
+    find("Next spot")
+    find("History")
+    shot("medicine-store")
+    back()
     adb("shell", "cmd", "uimode", "night", "yes")
     time.sleep(2)
     for tab in ("Today", "Symptoms", "Refills", "More"):
